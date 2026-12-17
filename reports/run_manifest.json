@@ -1,0 +1,42 @@
+{
+  "version": "direction-1m-v1",
+  "device": "cpu",
+  "python": "3.11.9",
+  "lightgbm": "4.6.0",
+  "polars": "1.36.1",
+  "numpy": "2.2.5",
+  "dataset": "data/manifests/2026-10-sha256sums.txt",
+  "configuration": "configs/direction_1m.py",
+  "labels": {
+    "radius": 10,
+    "min_log_move": 0.001,
+    "noise_factor": 0.75
+  },
+  "window_rows": 64,
+  "classes": {
+    "-1": "SELL_HOLD",
+    "0": "NEUTRAL",
+    "1": "BUY_HOLD"
+  },
+  "features": [
+    "return_1",
+    "return_3",
+    "return_10",
+    "return_20",
+    "volatility_10",
+    "range",
+    "body",
+    "relative_volume",
+    "move_now",
+    "move_previous"
+  ],
+  "rows": {
+    "train": 5065721,
+    "validation": 1276910,
+    "test": 1639720
+  },
+  "sha256": {
+    "models/direction_1m.json": "197e61e9440f56c22412870b891cd4c08fc63cb7fe42c677398fb3b9f79ce24d",
+    "reports/metrics_1m.json": "e7802b1e58c21d5081a6864639a0367ce77a55a3a91a98437075a4f45e771f9b"
+  }
+}

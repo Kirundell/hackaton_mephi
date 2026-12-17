@@ -1,0 +1,24 @@
+{
+  "source": "historical_csv",
+  "symbol": "NEAR",
+  "date_utc": "2026-10-23",
+  "local_example_vs_csv": {
+    "rd_mismatches": 0,
+    "last_ohlcv_mismatches": []
+  },
+  "bars": 1439,
+  "windows_crossing_gap": 63,
+  "delivered": 1313,
+  "signals": {
+    "NEUTRAL": 715,
+    "BUY_HOLD": 274,
+    "SELL_HOLD": 324
+  },
+  "paper_trades": 596,
+  "unfilled_directional": 2,
+  "signed_return_counts": {
+    "up": 280,
+    "down": 283,
+    "flat": 33
+  }
+}

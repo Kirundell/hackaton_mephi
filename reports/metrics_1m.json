@@ -1,0 +1,562 @@
+{
+  "rows": {
+    "train": 5065721,
+    "validation": 1276910,
+    "test": 1639720
+  },
+  "class_order": [
+    -1,
+    0,
+    1
+  ],
+  "classes": {
+    "-1": "SELL_HOLD",
+    "0": "NEUTRAL",
+    "1": "BUY_HOLD"
+  },
+  "window": 64,
+  "train_support": [
+    773576,
+    3598465,
+    693680
+  ],
+  "majority": 0,
+  "majority_share": 0.7103559394605428,
+  "parameters": {
+    "objective": "multiclass",
+    "num_class": 3,
+    "learning_rate": 0.12,
+    "num_leaves": 15,
+    "min_data_in_leaf": 500,
+    "max_bin": 127,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 4,
+    "seed": 42,
+    "verbosity": -1
+  },
+  "rounds": 50,
+  "features": [
+    "return_1",
+    "return_3",
+    "return_10",
+    "return_20",
+    "volatility_10",
+    "range",
+    "body",
+    "relative_volume",
+    "move_now",
+    "move_previous"
+  ],
+  "direction_weight": 2.0,
+  "validation_trials": [
+    {
+      "features": 8,
+      "weight": 1.0,
+      "macro_f1": 0.28352469670265174
+    },
+    {
+      "features": 8,
+      "weight": 1.25,
+      "macro_f1": 0.4190482888573277
+    },
+    {
+      "features": 8,
+      "weight": 1.5,
+      "macro_f1": 0.5074904645070367
+    },
+    {
+      "features": 8,
+      "weight": 1.75,
+      "macro_f1": 0.5402385281394225
+    },
+    {
+      "features": 8,
+      "weight": 2.0,
+      "macro_f1": 0.5504775659482463
+    },
+    {
+      "features": 8,
+      "weight": 2.5,
+      "macro_f1": 0.5442446294773905
+    },
+    {
+      "features": 8,
+      "weight": 3.0,
+      "macro_f1": 0.5296617619540247
+    },
+    {
+      "features": 10,
+      "weight": 1.0,
+      "macro_f1": 0.30273496927248494
+    },
+    {
+      "features": 10,
+      "weight": 1.25,
+      "macro_f1": 0.48105230233814655
+    },
+    {
+      "features": 10,
+      "weight": 1.5,
+      "macro_f1": 0.5463040846475766
+    },
+    {
+      "features": 10,
+      "weight": 1.75,
+      "macro_f1": 0.5663902891153573
+    },
+    {
+      "features": 10,
+      "weight": 2.0,
+      "macro_f1": 0.5698311756433471
+    },
+    {
+      "features": 10,
+      "weight": 2.5,
+      "macro_f1": 0.5619275857713836
+    },
+    {
+      "features": 10,
+      "weight": 3.0,
+      "macro_f1": 0.5479092174722374
+    }
+  ],
+  "validation": {
+    "majority": {
+      "macro_f1": 0.27683345194012937,
+      "precision": [
+        0.0,
+        0.7101330555794848,
+        0.0
+      ],
+      "recall": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "f1": [
+        0.0,
+        0.8305003558203881,
+        0.0
+      ],
+      "support": [
+        193788,
+        906776,
+        176346
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          193788,
+          0
+        ],
+        [
+          0,
+          906776,
+          0
+        ],
+        [
+          0,
+          176346,
+          0
+        ]
+      ],
+      "temporal": {
+        "duration_minutes": {
+          "-1": {
+            "runs": 0,
+            "mean": null,
+            "median": null
+          },
+          "0": {
+            "runs": 980,
+            "mean": 1302.969387755102,
+            "median": 388.0
+          },
+          "1": {
+            "runs": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        "adjacent_pairs": 1275930,
+        "true_changes": 141050,
+        "predicted_changes": 0,
+        "matched": 0,
+        "missed": 141050,
+        "false_switches": 0,
+        "false_per_1000_pairs": 0.0,
+        "delay_mean_minutes": null,
+        "delay_median_minutes": null,
+        "delay_p90_minutes": null
+      }
+    },
+    "momentum_20m": {
+      "macro_f1": 0.40397506172478453,
+      "precision": [
+        0.25789552322432435,
+        0.742426600039123,
+        0.26280028693109136
+      ],
+      "recall": [
+        0.570045616859661,
+        0.36832801044579916,
+        0.5941671486736303
+      ],
+      "f1": [
+        0.3551272077308353,
+        0.4923797027951409,
+        0.36441827464837717
+      ],
+      "support": [
+        193788,
+        906776,
+        176346
+      ],
+      "confusion_matrix": [
+        [
+          110468,
+          62539,
+          20781
+        ],
+        [
+          299643,
+          333991,
+          273142
+        ],
+        [
+          18233,
+          53334,
+          104779
+        ]
+      ],
+      "temporal": {
+        "duration_minutes": {
+          "-1": {
+            "runs": 61397,
+            "mean": 6.976627522517387,
+            "median": 3.0
+          },
+          "0": {
+            "runs": 107941,
+            "mean": 4.167684197848825,
+            "median": 2.0
+          },
+          "1": {
+            "runs": 55915,
+            "mean": 7.1305016542967,
+            "median": 3.0
+          }
+        },
+        "adjacent_pairs": 1275930,
+        "true_changes": 141050,
+        "predicted_changes": 224273,
+        "matched": 57394,
+        "missed": 83656,
+        "false_switches": 166879,
+        "false_per_1000_pairs": 130.79009036545892,
+        "delay_mean_minutes": 5.249294351325923,
+        "delay_median_minutes": 3.0,
+        "delay_p90_minutes": 13.0
+      }
+    },
+    "lightgbm": {
+      "macro_f1": 0.5698311756433471,
+      "precision": [
+        0.41436967531037755,
+        0.8055624147297356,
+        0.41611890780517435
+      ],
+      "recall": [
+        0.6312258756992177,
+        0.6439881514287983,
+        0.6059734839463328
+      ],
+      "f1": [
+        0.5003098203859769,
+        0.7157703393502514,
+        0.4934133671938128
+      ],
+      "support": [
+        193788,
+        906776,
+        176346
+      ],
+      "confusion_matrix": [
+        [
+          122324,
+          71464,
+          0
+        ],
+        [
+          172880,
+          583953,
+          149943
+        ],
+        [
+          1,
+          69484,
+          106861
+        ]
+      ],
+      "temporal": {
+        "duration_minutes": {
+          "-1": {
+            "runs": 68334,
+            "mean": 4.3200310240875694,
+            "median": 3.0
+          },
+          "0": {
+            "runs": 130680,
+            "mean": 5.547145699418427,
+            "median": 4.0
+          },
+          "1": {
+            "runs": 62071,
+            "mean": 4.137262167517842,
+            "median": 3.0
+          }
+        },
+        "adjacent_pairs": 1275930,
+        "true_changes": 141050,
+        "predicted_changes": 260105,
+        "matched": 86118,
+        "missed": 54932,
+        "false_switches": 173987,
+        "false_per_1000_pairs": 136.36092889108338,
+        "delay_mean_minutes": 2.8687730787988572,
+        "delay_median_minutes": 2.0,
+        "delay_p90_minutes": 8.0
+      }
+    }
+  },
+  "test": {
+    "majority": {
+      "macro_f1": 0.27778945794422666,
+      "precision": [
+        0.0,
+        0.7143372039128632,
+        0.0
+      ],
+      "recall": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "f1": [
+        0.0,
+        0.83336837383268,
+        0.0
+      ],
+      "support": [
+        245067,
+        1171313,
+        223340
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          245067,
+          0
+        ],
+        [
+          0,
+          1171313,
+          0
+        ],
+        [
+          0,
+          223340,
+          0
+        ]
+      ],
+      "temporal": {
+        "duration_minutes": {
+          "-1": {
+            "runs": 0,
+            "mean": null,
+            "median": null
+          },
+          "0": {
+            "runs": 1353,
+            "mean": 1211.9142645971915,
+            "median": 316.0
+          },
+          "1": {
+            "runs": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        "adjacent_pairs": 1638367,
+        "true_changes": 180463,
+        "predicted_changes": 0,
+        "matched": 0,
+        "missed": 180463,
+        "false_switches": 0,
+        "false_per_1000_pairs": 0.0,
+        "delay_mean_minutes": null,
+        "delay_median_minutes": null,
+        "delay_p90_minutes": null
+      }
+    },
+    "momentum_20m": {
+      "macro_f1": 0.39063475814023646,
+      "precision": [
+        0.249227256918124,
+        0.7433305877045752,
+        0.24958703185969242
+      ],
+      "recall": [
+        0.5701828479558652,
+        0.3474741593408423,
+        0.5939822691859944
+      ],
+      "f1": [
+        0.3468473388173735,
+        0.47357361026267564,
+        0.3514833253406601
+      ],
+      "support": [
+        245067,
+        1171313,
+        223340
+      ],
+      "confusion_matrix": [
+        [
+          139733,
+          75649,
+          29685
+        ],
+        [
+          395139,
+          407001,
+          369173
+        ],
+        [
+          25793,
+          64887,
+          132660
+        ]
+      ],
+      "temporal": {
+        "duration_minutes": {
+          "-1": {
+            "runs": 80935,
+            "mean": 6.927349107308334,
+            "median": 3.0
+          },
+          "0": {
+            "runs": 140517,
+            "mean": 3.8965890248155026,
+            "median": 2.0
+          },
+          "1": {
+            "runs": 74357,
+            "mean": 7.148190486437054,
+            "median": 3.0
+          }
+        },
+        "adjacent_pairs": 1638367,
+        "true_changes": 180463,
+        "predicted_changes": 294456,
+        "matched": 73948,
+        "missed": 106515,
+        "false_switches": 220508,
+        "false_per_1000_pairs": 134.5901132041844,
+        "delay_mean_minutes": 5.2256450478714775,
+        "delay_median_minutes": 3.0,
+        "delay_p90_minutes": 13.0
+      }
+    },
+    "lightgbm": {
+      "macro_f1": 0.568093842014428,
+      "precision": [
+        0.4128883847646105,
+        0.809064438808067,
+        0.407864150348686
+      ],
+      "recall": [
+        0.6357281886178066,
+        0.6440635423665578,
+        0.6025611175785798
+      ],
+      "f1": [
+        0.5006306244065302,
+        0.7171961660807283,
+        0.4864547355560255
+      ],
+      "support": [
+        245067,
+        1171313,
+        223340
+      ],
+      "confusion_matrix": [
+        [
+          155796,
+          89271,
+          0
+        ],
+        [
+          221536,
+          754400,
+          195377
+        ],
+        [
+          0,
+          88764,
+          134576
+        ]
+      ],
+      "temporal": {
+        "duration_minutes": {
+          "-1": {
+            "runs": 87622,
+            "mean": 4.306361416082719,
+            "median": 3.0
+          },
+          "0": {
+            "runs": 167664,
+            "mean": 5.561330995323981,
+            "median": 4.0
+          },
+          "1": {
+            "runs": 79651,
+            "mean": 4.142484086828791,
+            "median": 3.0
+          }
+        },
+        "adjacent_pairs": 1638367,
+        "true_changes": 180463,
+        "predicted_changes": 333584,
+        "matched": 110653,
+        "missed": 69810,
+        "false_switches": 222931,
+        "false_per_1000_pairs": 136.0690248277706,
+        "delay_mean_minutes": 2.877237851662404,
+        "delay_median_minutes": 2.0,
+        "delay_p90_minutes": 8.0
+      }
+    }
+  },
+  "test_errors": [
+    {
+      "symbol": "0G",
+      "utc": "2026-10-23T01:54:00+00:00",
+      "actual": -1,
+      "predicted": 0
+    },
+    {
+      "symbol": "0G",
+      "utc": "2026-10-23T00:10:00+00:00",
+      "actual": 0,
+      "predicted": -1
+    },
+    {
+      "symbol": "0G",
+      "utc": "2026-10-23T00:19:00+00:00",
+      "actual": 1,
+      "predicted": 0
+    }
+  ]
+}

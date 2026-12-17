@@ -1,0 +1,29 @@
+{
+  "received_after_each_request": [
+    {
+      "version": "direction.v1",
+      "symbol": "NEAR",
+      "timeframe": "1m",
+      "window_end_ms": 1792717380000,
+      "direction": "NEUTRAL",
+      "confidence": 0.7200818471536073
+    },
+    {
+      "version": "direction.v1",
+      "symbol": "NEAR",
+      "timeframe": "1m",
+      "window_end_ms": 1792717380000,
+      "direction": "NEUTRAL",
+      "confidence": 0.7200818471536073
+    },
+    {
+      "version": "direction.v1",
+      "symbol": "NEAR",
+      "timeframe": "1m",
+      "window_end_ms": 1792717440000,
+      "direction": "NEUTRAL",
+      "confidence": 0.8548413888392236
+    }
+  ],
+  "distinct_events": 2
+}

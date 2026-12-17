@@ -1,0 +1,3 @@
+data/raw/**/*.csv text eol=lf
+models/*.json text eol=lf
+reports/*.json text eol=lf
