@@ -15,11 +15,20 @@ Number = Annotated[float, Field(strict=True, allow_inf_nan=False)]
 Row = tuple[Number, Number, Number, Number, Number, Number]
 
 
+class RDProvenance(BaseModel):
+    observationMode: str
+    rdVersion: str
+    availableAt: int | None
+    receivedAt: int | None
+    computedAt: int | None
+
+
 class WindowItem(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
     symbol: str = Field(min_length=1)
     expectedPoints: Literal[64]
+    rdProvenance: list[RDProvenance] | None = None
 
 
 class ReadyWindow(WindowItem):
@@ -32,6 +41,8 @@ class ReadyWindow(WindowItem):
 
     @model_validator(mode="after")
     def check_span(self):
+        if self.rdProvenance is not None and len(self.rdProvenance) != WINDOW:
+            raise ValueError("Expected one RD provenance record per minute")
         if self.windowEndTimestamp - self.windowStartTimestamp != (WINDOW - 1) * MINUTE_MS:
             raise ValueError("Expected 64 consecutive minutes")
         return self
